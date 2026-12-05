@@ -1,0 +1,17 @@
+com\chatbot\model\ChatMessage.class
+com\chatbot\web\ChatController$Chat.class
+com\chatbot\repo\ChatSessionRepository.class
+com\chatbot\web\ApiErrors.class
+com\chatbot\ChatbotApplication.class
+com\chatbot\web\AuthController.class
+com\chatbot\web\ChatController$SendReq.class
+com\chatbot\repo\ChatMessageRepository.class
+com\chatbot\service\AiService$AiMessage.class
+com\chatbot\config\SecurityConfig.class
+com\chatbot\web\AuthController$RegisterReq.class
+com\chatbot\web\ChatController.class
+com\chatbot\repo\UserRepository.class
+com\chatbot\model\ChatSession.class
+com\chatbot\web\ChatController$Msg.class
+com\chatbot\model\User.class
+com\chatbot\service\AiService.class
